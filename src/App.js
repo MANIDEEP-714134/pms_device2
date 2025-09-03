@@ -122,7 +122,7 @@ function App() {
               </p>
               <p className="live-value">
                 <strong>Aerators Working (line2):</strong>{" "}
-                {Math.round(liveData.data.line2 / 2.3)}
+                {Math.round(liveData.data.line2 / 2.1)}
               </p>
                {lastUpdated && (
                 <p className="timestamp">
